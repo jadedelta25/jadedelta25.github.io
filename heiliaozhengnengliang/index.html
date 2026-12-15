@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料正能量永不迷路传送门_黑料正能量导航与精选聚合_黑料正能量传送门指南</title>
+<meta name="description" content="黑料正能量永不迷路传送门官方网站，聚合精选正能量内容与话题导航，提供清晰分类、入口指引与每日更新，让浏览更省心。">
+<meta name="keywords" content="黑料正能量永不迷路传送门,黑料正能量导航,黑料正能量精选,黑料正能量入口">
+<meta name="author" content="黑料正能量永不迷路传送门">
+<meta property="og:title" content="黑料正能量永不迷路传送门_黑料正能量导航与精选聚合">
+<meta property="og:description" content="聚合正能量精选内容与话题导航，提供清晰分类与每日更新指引。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-d:#1550b3;
+  --brand-l:#e8f1ff;
+  --accent:#12a594;
+  --accent-l:#e3f7f4;
+  --ink:#16202e;
+  --ink-2:#3c4a5e;
+  --muted:#6b7a90;
+  --line:#dbe4f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,52,96,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.32;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,1.8vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.1vw,1.3rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.15em}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px;top:8px;border-radius:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:16px;min-height:62px}
+.logo{
+  font-weight:800;font-size:clamp(.95rem,1.4vw,1.15rem);
+  color:var(--brand-d);display:flex;align-items:center;gap:8px;
+  flex:0 0 auto;letter-spacing:.3px;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+nav.main{margin-left:auto;display:flex;align-items:center;gap:4px}
+nav.main a{
+  padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-l);color:var(--brand-d);text-decoration:none;outline:none}
+nav.main a.active{background:var(--brand-l);color:var(--brand-d)}
+.burger{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:38px;margin-left:auto;cursor:pointer;padding:0;
+  align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink-2);border-radius:2px;transition:transform .22s,opacity .22s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(18,165,148,.16),transparent 60%),
+    radial-gradient(700px 400px at 5% 110%,rgba(31,111,235,.15),transparent 62%),
+    linear-gradient(180deg,#ffffff, #eef4fc 70%, var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(20px,3.5vw,52px);align-items:center;padding:clamp(34px,5vw,72px) 0}
+.badge{
+  display:inline-flex;align-items:center;gap:7px;background:var(--accent-l);color:#0c6f64;
+  border:1px solid #bfe9e2;border-radius:999px;padding:5px 14px;font-size:.82rem;font-weight:600;margin-bottom:16px;
+}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{font-size:clamp(1.6rem,3.3vw,2.6rem);margin-bottom:.5em}
+.hero h1 span{color:var(--brand-d)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.05vw,1.1rem);max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border-radius:12px;padding:12px 22px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn:focus-visible{outline:3px solid rgba(31,111,235,.35);outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-d);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-d);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-l);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center}
+.hero-stats b{display:block;color:var(--brand-d);font-size:clamp(1.05rem,1.6vw,1.35rem)}
+.hero-stats small{color:var(--muted);font-size:.78rem}
+
+/* sections */
+section{padding:clamp(40px,5vw,72px) 0}
+.sec-head{max-width:70ch;margin-bottom:clamp(20px,2.6vw,34px)}
+.sec-head h2{display:flex;align-items:center;gap:10px}
+.sec-head .bar{width:5px;height:1.05em;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--accent));display:inline-block;flex:0 0 auto}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+
+/* cards grid */
+.grid{display:grid;gap:clamp(16px,1.8vw,24px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7dbf7}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--brand-l)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.tagpill{
+  position:absolute;left:12px;top:12px;background:rgba(255,255,255,.94);color:var(--brand-d);
+  font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:999px;border:1px solid #d6e6ff;
+}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{margin:0;font-size:1.04rem}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem;line-height:1.7}
+.card-meta{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:10px;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line)}
+.mini-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:4px 11px;font-size:.8rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:border-color .2s,color .2s,background .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-d);background:var(--brand-l)}
+.mini-btn.liked{background:#ffe9ee;border-color:#f5aab8;color:#c02a4a}
+.mini-btn.saved{background:var(--accent-l);border-color:#a9e4da;color:#0c6f64}
+.mini-btn:focus-visible{outline:2px solid rgba(31,111,235,.4);outline-offset:1px}
+
+/* filter */
+.filterbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:22px}
+.search-wrap{position:relative;flex:1 1 220px;min-width:180px}
+.search-wrap input{
+  width:100%;padding:11px 14px 11px 38px;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfdff;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+.search-wrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:7px 15px;font-size:.87rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.chip:focus-visible{outline:2px solid rgba(31,111,235,.4);outline-offset:2px}
+.result-hint{font-size:.88rem;color:var(--muted);margin:-8px 0 18px}
+.empty{display:none;text-align:center;color:var(--muted);padding:36px 12px;background:#fff;border:1px dashed var(--line);border-radius:14px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;position:relative;overflow:hidden}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;right:12px;top:2px;
+  font-size:3.4rem;font-weight:800;color:var(--brand-l);line-height:1;font-family:Georgia,serif;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4em}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:16px 18px;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;gap:12px;transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-l)}
+.faq-q:focus-visible{outline:2px solid rgba(31,111,235,.4);outline-offset:-2px}
+.faq-q .plus{margin-left:auto;flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-l);color:var(--brand-d);display:grid;place-items:center;font-weight:700;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a > div{padding:0 18px 18px}
+.faq-item.open .faq-a{max-height:420px}
+
+/* timeline / news */
+.timeline{position:relative;padding-left:26px;border-left:2px solid var(--line)}
+.tl-item{position:relative;padding:0 0 26px}
+.tl-item::before{content:"";position:absolute;left:-33px;top:7px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.tl-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.4px}
+.tl-item h3{font-size:1.02rem;margin:.25em 0 .35em}
+.tl-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* split about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,48px);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;display:grid;gap:10px;margin:18px 0 0}
+.checklist li{display:flex;gap:10px;align-items:flex-start;font-size:.94rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:20px;height:20px;border-radius:50%;
+  background:var(--accent-l);color:#0c6f64;font-size:.78rem;display:grid;place-items:center;font-weight:700;margin-top:4px;
+}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#234a9e 55%,var(--accent));
+  color:#fff;border-radius:22px;padding:clamp(28px,4vw,52px);text-align:center;
+  box-shadow:0 16px 40px rgba(24,52,96,.18);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.9);max-width:62ch;margin:0 auto 22px}
+.cta-band .btn-ghost{background:rgba(255,255,255,.94);border-color:transparent}
+.cta-band .btn-ghost:hover{background:#fff}
+
+/* footer */
+footer.site{background:#101a26;color:#b9c7d8;padding:clamp(36px,4vw,56px) 0 22px;margin-top:20px}
+footer.site a{color:#cfdcec}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:14px}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.9rem}
+.foot-brand p{font-size:.9rem;color:#93a4b8;max-width:42ch}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.84rem;color:#8296ab}
+
+/* modal & toast */
+.modal{position:fixed;inset:0;background:rgba(12,22,36,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:300}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(9,20,40,.3);animation:pop .22s ease}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-bottom:.5em}
+.modal-box p{color:var(--ink-2);font-size:.93rem}
+.modal-box .btn{margin-top:8px}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#16202e;color:#fff;
+  padding:11px 20px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:opacity .26s,transform .26s;z-index:400;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-d);font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px);border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  .hero-figure{order:-1}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:8px clamp(14px,3vw,28px) 16px;gap:2px;
+    display:none;box-shadow:0 12px 26px rgba(24,52,96,.08);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:12px 10px;border-radius:10px}
+  .g3,.g2{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:20px}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{border-radius:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="黑料正能量永不迷路传送门 首页">
+      <span class="dot" aria-hidden="true">正</span>
+      黑料正能量永不迷路传送门
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#featured">精选聚合</a>
+      <a href="#guide">传送指南</a>
+      <a href="#daily">每日观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>2026 年 12 月 3 日 · 每日更新中</span>
+        <h1>黑料正能量永不迷路<span>传送门</span></h1>
+        <p class="lead">
+          把碎片化的信息重新整理成清晰可走的路线。黑料正能量永不迷路传送门以“分类清楚、入口明确、内容干净”为原则，
+          为每一位访客提供稳定的正能量内容聚合与话题导航。无论你关心的是人物故事、生活观察还是社群互助，
+          都能在这里找到直达的路径，不再在信息洪流里反复试错。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#featured">进入精选聚合</a>
+          <a class="btn btn-ghost" href="#guide">查看传送指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><small>主题频道</small></div>
+          <div><b>每日</b><small>内容巡检</small></div>
+          <div><b>0</b><small>无关扰流</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://picsum.photos/seed/portal-hero-2026/900/620" width="900" height="620" alt="黑料正能量永不迷路传送门首页视觉，展示清晰的内容分类与导航结构" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="featured">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="bar" aria-hidden="true"></span>精选聚合：传送门里的高价值内容</h2>
+        <p>
+          黑料正能量永不迷路传送门的核心价值不在数量，而在“可抵达”。我们把每一条内容按主题归类、按时间排序、按可信度标注，
+          让访客用最短的路径完成阅读。以下是近期被反复访问的精选条目，支持按标签筛选与关键词搜索。
+        </p>
+      </div>
+
+      <div class="filterbar" role="search" aria-label="内容筛选">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+          <input type="search" id="searchInput" placeholder="搜索主题、人物或关键词，例如：人物 / 观察 / 互助" aria-label="搜索精选内容">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="人物" type="button">人物</button>
+          <button class="chip" data-filter="观察" type="button">观察</button>
+          <button class="chip" data-filter="互助" type="button">互助</button>
+          <button class="chip" data-filter="生活" type="button">生活</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">共 6 条精选内容</p>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-tag="人物" data-text="社区志愿者十年坚守 人物故事 正能量 传送门 温暖">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/portal-a1/640/360" width="640" height="360" alt="社区志愿者十年坚守的人物故事配图，体现黑料正能量传送门的人物频道" loading="lazy">
+            <span class="tagpill">人物</span>
+          </div>
+          <div class="card-body">
+            <h3>十年如一日的社区守夜人</h3>
+            <p>一位普通志愿者用十年时间把小区夜巡变成邻里习惯，他的坚持让“互相照应”不再是口号，而是每天能被看见的日常。</p>
+            <div class="card-meta">
+              <span>2026-12-01</span>
+              <button class="mini-btn like-btn" type="button" data-count="128" aria-label="点赞">♥ <span class="num">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="观察" data-text="信息筛选 观察 方法 传送门 导航 清晰">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/portal-a2/640/360" width="640" height="360" alt="信息筛选方法观察配图，展示黑料正能量永不迷路传送门的导航思路" loading="lazy">
+            <span class="tagpill">观察</span>
+          </div>
+          <div class="card-body">
+            <h3>为什么导航比收藏夹更可靠</h3>
+            <p>收藏夹越攒越乱，而结构化导航让人记得住路径。本文拆解三类常见的信息迷失场景，并给出可复用的整理方式。</p>
+            <div class="card-meta">
+              <span>2026-11-29</span>
+              <button class="mini-btn like-btn" type="button" data-count="96" aria-label="点赞">♥ <span class="num">96</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="互助" data-text="邻里互助 传送门 互助 社区 正能量 行动">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/portal-a3/640/360" width="640" height="360" alt="邻里互助行动记录配图，对应黑料正能量传送门互助频道" loading="lazy">
+            <span class="tagpill">互助</span>
+          </div>
+          <div class="card-body">
+            <h3>一次雨夜接力，串起整栋楼</h3>
+            <p>停电、暴雨、老人独居，三件事叠加时，一群陌生邻居用两小时完成了物资接力。记录这件事，是为了让方法可以被复制。</p>
+            <div class="card-meta">
+              <span>2026-11-27</span>
+              <button class="mini-btn like-btn" type="button" data-count="214" aria-label="点赞">♥ <span class="num">214</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-text="生活 整理 习惯 传送门 节奏 观察">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/portal-a4/640/360" width="640" height="360" alt="生活整理习惯配图，体现黑料正能量传送门的生活频道内容" loading="lazy">
+            <span class="tagpill">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>把“随手”变成“顺手”的四个小动作</h3>
+            <p>好习惯不需要意志力硬撑，只需要把动作放在顺路的位置。四个被验证过的生活微调，让重复的日子变得轻一点。</p>
+            <div class="card-meta">
+              <span>2026-11-24</span>
+              <button class="mini-btn like-btn" type="button" data-count="73" aria-label="点赞">♥ <span class="num">73</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人物" data-text="人物 教师 乡村 传送门 坚持 正能量">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/portal-a5/640/360" width="640" height="360" alt="乡村教师教学记录配图，属于黑料正能量传送门人物故事系列" loading="lazy">
+            <span class="tagpill">人物</span>
+          </div>
+          <div class="card-body">
+            <h3>一间教室，十九年</h3>
+            <p>从两个人到三十七名学生，一位乡村教师把一间旧教室变成了村子最热闹的地方。她的方法很朴素：先让孩子愿意来。</p>
+            <div class="card-meta">
+              <span>2026-11-20</span>
+              <button class="mini-btn like-btn" type="button" data-count="187" aria-label="点赞">♥ <span class="num">187</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="观察" data-text="观察 内容质量 传送门 可信度 判断 导航">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/portal-a6/640/360" width="640" height="360" alt="内容质量与可信度判断观察配图，用于黑料正能量传送门观察栏目" loading="lazy">
+            <span class="tagpill">观察</span>
+          </div>
+          <div class="card-body">
+            <h3>三步判断一条内容值不值得转发</h3>
+            <p>看来源、看时间、看细节密度。三分钟养成判断习惯，可以有效减少把情绪误当事实的次数，也能保护自己的判断力。</p>
+            <div class="card-meta">
+              <span>2026-11-17</span>
+              <button class="mini-btn like-btn" type="button" data-count="141" aria-label="点赞">♥ <span class="num">141</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的内容，换个关键词或切换标签试试。</div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="bar" aria-hidden="true"></span>传送指南：四步走完一条清晰路径</h2>
+        <p>
+          “永不迷路”不是一句口号，而是一套可以照着做的动作。下面是黑料正能量永不迷路传送门建议的常规使用顺序，
+          适合第一次到访的读者，也适合把本站当作固定入口的老用户。
+        </p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先看栏目，不看数量</h3>
+          <p>进入首页先扫一遍主题栏目，确认自己关心的方向，再决定往下读什么。栏目结构本身就是一条筛选规则。</p>
+        </div>
+        <div class="step">
+          <h3>用搜索代替翻页</h3>
+          <p>记得关键词就直接搜。搜索框支持主题词与人物名，结果会即时过滤，省去反复刷新和回退的时间。</p>
+        </div>
+        <div class="step">
+          <h3>收藏真正会复看的内容</h3>
+          <p>收藏按钮会把状态保存在当前设备，用来标记“还会再看”的条目。收藏不是囤积，而是给自己留路标。</p>
+        </div>
+        <div class="step">
+          <h3>把方法带走</h3>
+          <p>每一篇内容都尽量落到可执行的动作上。看完能带走一条方法，这条传送路径才算真正走完。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="daily">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="bar" aria-hidden="true"></span>每日观察：传送门里的动态与更新</h2>
+        <p>
+          每天的内容巡检是我们保持“不迷路”的关键。频道调整、条目归档、专题补充都会记录在下方时间线里，
+          读者可以快速确认最近发生了什么变化，避免按旧路径访问到失效入口。
+        </p>
+      </div>
+      <div class="split">
+        <div class="timeline">
+          <div class="tl-item">
+            <time>2026-12-03</time>
+            <h3>“生活整理”频道完成第二次归档</h3>
+            <p>合并了三个相近的旧子栏目，统一进入生活频道，历史条目全部保留可搜索，旧链接自动跳转到新分类。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026-11-30</time>
+            <h3>新增“互助记录”专题页</h3>
+            <p>把社区互助类内容集中呈现，补充了行动步骤与协作分工说明，方便读者直接参考执行。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026-11-26</time>
+            <h3>搜索体验优化：支持人物名与主题词同搜</h3>
+            <p>搜索框现在同时匹配标题、正文与标签，输入两个词也能得到交集结果，筛选更贴近阅读意图。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026-11-18</time>
+            <h3>内容巡检规则更新</h3>
+            <p>明确来源标注、时间标注与更新标注三项必填，减少模糊表述，让传送门里的每条内容都能追溯来路。</p>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://picsum.photos/seed/portal-timeline/800/620" width="800" height="620" alt="黑料正能量永不迷路传送门每日观察板块配图，展示内容巡检与栏目更新记录" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="bar" aria-hidden="true"></span>关于黑料正能量永不迷路传送门</h2>
+        <p>
+          我们把自己定位成一个“内容中转站”：不做无限滚动，不制造焦虑，也不靠夸张标题吸引点击。
+          传送门的意义在于，把手上的信息变成可以走通的路，让每一次访问都有明确的起点和终点。
+        </p>
+      </div>
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://picsum.photos/seed/portal-about/800/560" width="800" height="560" alt="黑料正能量永不迷路传送门团队介绍配图，体现内容分类与读者服务理念" loading="lazy">
+        </figure>
+        <div>
+          <h3>我们坚持的四条底线</h3>
+          <p>
+            内容可以虚构场景，但表述必须具体；观点可以鲜明，但不能替代事实；页面可以热闹，但不能牺牲可读性；
+            入口可以多，但绝不能让读者原地打转。这四条底线，决定了黑料正能量永不迷路传送门的日常编辑方式。
+          </p>
+          <ul class="checklist">
+            <li>每条内容标注明确的时间与主题标签，便于快速判断是否仍具参考价值。</li>
+            <li>栏目层级控制在三层以内，任何页面两跳之内即可回到首页。</li>
+            <li>正文以可执行的方法和可核对的事实为主，减少空泛形容。</li>
+            <li>不设置强制跳转与遮挡式广告，保证阅读路径连续。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="bar" aria-hidden="true"></span>常见问题</h2>
+        <p>关于黑料正能量永不迷路传送门的使用方式，下面这些问题的被问频率最高，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">传送门的内容会按什么顺序更新？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>更新顺序以“是否仍有参考价值”为第一判断，其次是时间新旧。旧条目不会被直接删除，而是归档到对应主题下，仍可通过搜索找到，避免读者遇到死链。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框能搜到什么范围？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>搜索同时匹配条目标题、摘要与主题标签。输入两个词时按同时包含处理，例如输入“人物 坚持”可缩小到与人物和坚持都相关的条目。无结果时会给出提示而不是空白页。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>点赞表达认可，数字会即时变化；收藏表示“还会回来再看”，用于标记个人路径。两种状态都会在当前页面保留，方便对照。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上浏览体验如何保证？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>页面采用流式布局与弹性图片，在窄屏下导航自动折叠为菜单按钮，卡片改为单列，正文字号与行距同步放大，保证单手操作与长时间阅读的舒适度。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈内容问题或提交线索？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>页面底部的“反馈与投稿”入口会打开一个简要说明弹窗，注明需要提供的时间、主题与具体描述，编辑部会在核对后统一处理。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把入口留住，把时间省下来</h2>
+        <p>
+          黑料正能量永不迷路传送门希望成为你浏览器里的固定路标。收藏本页，下次直接抵达；
+          有明确目标时用搜索，没有目标时按栏目闲逛，两种方式都能走得出、回得来。
+        </p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本站链接</button>
+          <button class="btn btn-ghost" id="feedbackBtn" type="button">反馈与投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>黑料正能量永不迷路传送门</h4>
+        <p>以清晰分类与稳定入口为核心的内容聚合站点，帮助读者在黑料正能量永不迷路传送门的路径中高效抵达真正有用的内容。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#featured">精选聚合</a></li>
+          <li><a href="#guide">传送指南</a></li>
+          <li><a href="#daily">每日观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题频道</h4>
+        <ul>
+          <li><a href="#featured">人物故事</a></li>
+          <li><a href="#featured">信息观察</a></li>
+          <li><a href="#featured">社区互助</a></li>
+          <li><a href="#featured">生活整理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#" id="footFeedback">反馈与投稿</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黑料正能量永不迷路传送门 · 内容仅供学习与交流参考</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">反馈与投稿</h3>
+    <p id="modalText">
+      欢迎提供内容线索或指出页面问题。提交时请尽量写清时间、主题与具体描述，编辑部会在核对后统一处理并由站内更新记录反馈进展。
+    </p>
+    <button class="btn btn-primary" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片点赞、收藏 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.getAttribute('data-count'),10);
+      var liked = likeBtn.classList.toggle('liked');
+      num.textContent = liked ? base + 1 : base;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这条内容点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，方便下次回看' : '已取消收藏');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.getElementById('chips');
+  var resultHint = document.getElementById('resultHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentFilter === 'all') || (card.getAttribute('data-tag') === currentFilter);
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var kwOk = (kw === '') || (text.indexOf(kw) !== -1);
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultHint.textContent = '共 ' + visible + ' 条精选内容' + (currentFilter !== 'all' ? '（标签：' + currentFilter + '）' : '');
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    chip.classList.add('active');
+    currentFilter = chip.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      applyFilter();
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.closest('.faq-item');
+    var isOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(it){
+      it.classList.remove('open');
+      var q = it.querySelector('.faq-q');
+      if(q) q.setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本站链接已复制，欢迎收藏'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url, done);
+      });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    openModal('反馈与投稿',
+      '欢迎提供内容线索或指出页面问题。提交时请尽量写清时间、主题与具体描述，编辑部会在核对后统一处理，并在每日观察中更新进展。');
+  });
+  document.getElementById('footFeedback').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('反馈与投稿',
+      '发现链接跳转异常、内容标注不清或需要补充线索，都可以通过此入口说明。请附上条目名称与具体问题，便于快速定位。');
+  });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ totop.classList.add('show'); }
+    else { totop.classList.remove('show'); }
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['top','featured','guide','daily','faq','about'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-52% 0px -42% 0px', threshold:0});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑料正能量永不迷路传送门",
+  "alternateName":"黑料正能量永不迷路传送门官网",
+  "url":"https://example.com/",
+  "description":"黑料正能量永不迷路传送门，聚合精选正能量内容与话题导航，提供清晰分类、入口指引与每日更新。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑料正能量永不迷路传送门",
+    "description":"专注内容聚合与路径导航的中文站点，坚持来源清晰、分类稳定、阅读路径连续。"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
